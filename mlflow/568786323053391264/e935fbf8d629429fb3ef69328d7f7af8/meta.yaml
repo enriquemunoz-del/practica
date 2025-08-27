@@ -1,0 +1,15 @@
+artifact_uri: file:///content/Practica/mlflow/568786323053391264/e935fbf8d629429fb3ef69328d7f7af8/artifacts
+end_time: 1756282078799
+entry_point_name: ''
+experiment_id: '568786323053391264'
+lifecycle_stage: active
+run_id: e935fbf8d629429fb3ef69328d7f7af8
+run_name: skillful-snake-839
+run_uuid: e935fbf8d629429fb3ef69328d7f7af8
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756282075340
+status: 3
+tags: []
+user_id: root

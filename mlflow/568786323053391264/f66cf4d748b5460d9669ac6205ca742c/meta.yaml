@@ -1,0 +1,15 @@
+artifact_uri: file:///content/Practica/mlflow/568786323053391264/f66cf4d748b5460d9669ac6205ca742c/artifacts
+end_time: 1756282172153
+entry_point_name: ''
+experiment_id: '568786323053391264'
+lifecycle_stage: active
+run_id: f66cf4d748b5460d9669ac6205ca742c
+run_name: calm-duck-928
+run_uuid: f66cf4d748b5460d9669ac6205ca742c
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756282161462
+status: 3
+tags: []
+user_id: root

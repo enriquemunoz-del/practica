@@ -1,0 +1,15 @@
+artifact_uri: file:///content/Practica/mlflow/444786865685277580/1d9b21ef453543318c1f395e6312fac4/artifacts
+end_time: 1756282730562
+entry_point_name: ''
+experiment_id: '444786865685277580'
+lifecycle_stage: active
+run_id: 1d9b21ef453543318c1f395e6312fac4
+run_name: receptive-deer-96
+run_uuid: 1d9b21ef453543318c1f395e6312fac4
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756282720599
+status: 3
+tags: []
+user_id: root
